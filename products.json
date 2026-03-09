@@ -1,0 +1,16 @@
+{
+  "products": [
+    {
+      "id": "shadow-bypass-vip",
+      "name": "ApexServices Bypass VIP",
+      "newPrice": "₺50.00",
+      "oldPrice": null,
+      "discount": null,
+      "stock": "Stokta Var",
+      "subtitle": "PUBG Mobile Bypass",
+      "link": "product-shadow-bypass.html",
+      "badge": null,
+      "icon": "fas fa-shield-alt"
+    }
+  ]
+}

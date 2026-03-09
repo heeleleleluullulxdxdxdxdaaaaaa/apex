@@ -1,0 +1,17 @@
+{
+  "name": "nirvana-discord-bot",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "bot": "node bot/index.js",
+    "deploy:commands": "node bot/deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "@discordjs/voice": "^0.16.1",
+    "libsodium-wrappers": "^0.7.13",
+    "ffmpeg-static": "^5.2.0"
+  }
+}
